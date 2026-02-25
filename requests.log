@@ -1,0 +1,26 @@
+{"timestamp": "2025-11-17T09:55:14", "type": "event", "message": "Server starting..."}
+{"timestamp": "2025-11-17T09:55:14", "type": "event", "message": "Server listening on 127.0.0.1:8888"}
+{"timestamp": "2025-11-17T09:56:59", "type": "event", "message": "New connection from 127.0.0.1:50281"}
+{"timestamp": "2025-11-17T09:57:32", "type": "event", "message": "User 'admin' logged in as admin."}
+{"timestamp": "2025-11-17T09:58:51", "type": "request", "username": "admin", "url": "https://www.google.com/search?sca_esv=9b5f46cf9156ee19&rlz=1C1VDKB_enIN1182IN1182&sxsrf=AE3TifMrjoONG4ykbpAejn0h03ETYj9Y_w:1763353703727&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeioyp3OhN11EY0n5qfq-zEMZldv_eRjZ2XLYc5GnVnMEIxC4WQfoNDH7FwchyAayylELsgfAj8BII40QoR58PCqSgAEBgGXxhCs_P2VRKK0fqJmJQAFtLqxN_BLVsD1lBj4oSktli1md6S-L0JmY0DnmDOVwu_tKZviJd7kxwlIz8G5UvA&q=porsche+911&sa=X&ved=2ahUKEwi93f64rPiQAxWwUGwGHZ7SB2AQtKgLegQIFBAB&biw=1536&bih=742&dpr=1.25#sv=CAMSVhoyKhBlLWhRTmdwbG1tTTdXT3RNMg5oUU5ncGxtbU03V090TToOa2dWQ19tX0tXanJrQ00gBCocCgZtb3NhaWMSEGUtaFFOZ3BsbW1NN1dPdE0YADABGAcg4MjKuAQwAkoKCAIQAhgCIAIoAg"}
+{"timestamp": "2025-11-17T10:00:17", "type": "event", "message": "Connection closed for 127.0.0.1:50281"}
+{"timestamp": "2025-11-17T10:00:41", "type": "event", "message": "New connection from 127.0.0.1:56272"}
+{"timestamp": "2025-11-17T10:00:58", "type": "event", "message": "User 'user' logged in as user."}
+{"timestamp": "2025-11-17T10:02:52", "type": "request", "username": "user", "url": "https://chatgpt.com/"}
+{"timestamp": "2025-11-17T10:06:22", "type": "event", "message": "Connection closed for 127.0.0.1:56272"}
+{"timestamp": "2025-11-17T10:20:40", "type": "event", "message": "Server starting..."}
+{"timestamp": "2025-11-17T10:20:40", "type": "event", "message": "Server listening on 127.0.0.1:8888"}
+{"timestamp": "2025-11-17T10:21:12", "type": "event", "message": "New connection from 127.0.0.1:61105"}
+{"timestamp": "2025-11-17T10:21:22", "type": "event", "message": "User 'user' logged in as user."}
+{"timestamp": "2025-11-17T10:23:15", "type": "request", "username": "user", "url": "https://example.com"}
+{"timestamp": "2025-11-17T10:24:34", "type": "event", "message": "Connection closed for 127.0.0.1:61105"}
+{"timestamp": "2025-11-17T10:24:52", "type": "event", "message": "New connection from 127.0.0.1:64061"}
+{"timestamp": "2025-11-17T10:25:00", "type": "event", "message": "User 'admin' logged in as admin."}
+{"timestamp": "2025-11-17T10:25:20", "type": "request", "username": "admin", "url": "https://example.com"}
+{"timestamp": "2025-11-17T10:25:39", "type": "request", "username": "admin", "url": "https://example.com/"}
+{"timestamp": "2025-11-17T10:27:48", "type": "event", "message": "New connection from 127.0.0.1:56991"}
+{"timestamp": "2025-11-17T10:28:07", "type": "event", "message": "User 'admin' logged in as admin."}
+{"timestamp": "2025-11-17T10:29:09", "type": "event", "message": "Connection error with 127.0.0.1:56991"}
+{"timestamp": "2025-11-17T10:29:09", "type": "event", "message": "Connection closed for 127.0.0.1:56991"}
+{"timestamp": "2025-11-17T10:29:12", "type": "event", "message": "Connection error with 127.0.0.1:64061"}
+{"timestamp": "2025-11-17T10:29:12", "type": "event", "message": "Connection closed for 127.0.0.1:64061"}
